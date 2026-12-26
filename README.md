@@ -44,6 +44,7 @@ Rust와 llvm-mingw가 필요하다. 도구 위치는 `ECLIPSE_TOOLS` 환경 변�
 
 ```powershell
 .\ECLIPSE_UE5\Tools\Run-Tests.ps1     # Rust와 전투 코어 시험, 물리 로그 저장
+.\ECLIPSE_UE5\Tools\Run-Tests-MSVC.ps1  # Visual Studio만으로 전투 코어 시험
 .\ECLIPSE_UE5\Tools\Render-Gif.ps1    # 로그를 GIF로 변환
 .\ECLIPSE_UE5\Tools\Build-Rapier.ps1  # 플랫폼 라이브러리 다시 만들기
 ```

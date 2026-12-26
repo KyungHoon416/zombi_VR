@@ -15,8 +15,9 @@
 | 경계값, 단독 차단, 추적 손실, 간격 보호, 장애물, 다수 좀비 | 성공 | `Evidence/core-tests.txt`. 검사 131건 |
 | Rust 정적 검사 (clippy) | 성공 | 경고 0건. 인자 개수 규칙은 제외 |
 | Win64·iOS·Android arm64 정적 라이브러리 생성 | 성공 | 아키텍처와 공개 함수 15개 확인 |
+| MSVC 14.52 컴파일과 Win64 라이브러리 링크·실행 | 성공 | `Tools/Run-Tests-MSVC.ps1`. 경고 0건, 검사 131건, 물리 로그가 clang 빌드와 같음 |
 | iOS·Android 앱 링크와 실행 | 미실시 | Mac과 Xcode, Android NDK 필요 |
-| UE C++ 컴파일, Blueprint 컴파일, PIE, 패키징 | 미실시 | UE 5.9와 Visual Studio 없음 |
+| UE C++ 컴파일, Blueprint 컴파일, PIE, 패키징 | 미실시 | UE 5.9 없음. Visual Studio 2026은 설치됨 |
 | Unreal MCP 연결, SM/BP_EclipseShield 실습 | 미실시 | 에디터 없음. 절차는 [EDITOR_TASKS.md](EDITOR_TASKS.md) |
 | iPhone·Android 실기기 추적, 발열, 프레임 | 미실시 | |
 | 방패 기사 3분 전투, 전리품 저장 | 미착수 | 워커를 UE에서 확인한 뒤 시작 |
@@ -76,7 +77,7 @@
 
 ### 다음 순서
 
-1. UE 5.9와 Visual Studio C++ 도구 설치, 프로젝트 컴파일, PIE에서 모의 입력 확인
+1. UE 5.9 설치, 프로젝트 컴파일, PIE에서 모의 입력 확인
 2. MCP 연결과 방패 실습
 3. PIE 물리 로그를 `Evidence`의 로그와 비교
 4. Mac에서 iPhone 빌드, 추적 안정성과 프레임 측정
