@@ -1,0 +1,14 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.9",
+	"Category": "Games",
+	"Description": "ECLIPSE 모바일 AR",
+	"Modules": [
+		{ "Name": "ECLIPSE_UE5", "Type": "Runtime", "LoadingPhase": "Default" }
+	],
+	"Plugins": [
+		{ "Name": "AppleARKit", "Enabled": true, "Optional": true, "SupportedTargetPlatforms": [ "IOS" ] },
+		{ "Name": "GoogleARCore", "Enabled": true, "Optional": true, "SupportedTargetPlatforms": [ "Android" ] }
+	],
+	"TargetPlatforms": [ "IOS", "Android", "Windows" ]
+}

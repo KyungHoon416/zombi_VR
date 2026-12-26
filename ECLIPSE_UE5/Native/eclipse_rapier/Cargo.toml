@@ -1,0 +1,19 @@
+[package]
+name = "eclipse_rapier"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+rapier3d = "=0.36.1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "debuginfo"
+# panic=unwind 유지: FFI 경계의 catch_unwind가 오류 코드로 바꾼다.

@@ -1,0 +1,22 @@
+# UE 생성물
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.slnx
+.vsconfig
+# Rust
+**/target/
+# 로컬
+/dist/
+.claude/
+.mcp.json
+# 키와 서명
+*.p12
+*.mobileprovision
+*.keystore
+*.jks
+.env
